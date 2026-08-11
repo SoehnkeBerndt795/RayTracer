@@ -49,3 +49,4 @@ public class Ray {
 		this.direction = direction;
 	}
 }
+

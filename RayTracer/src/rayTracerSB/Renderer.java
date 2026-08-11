@@ -174,3 +174,4 @@ public class Renderer {
 		return (double) shadowHits / shadowSamples;
 	}
 }
+

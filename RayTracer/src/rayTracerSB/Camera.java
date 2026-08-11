@@ -37,3 +37,4 @@ public class Camera {
 		return new Ray(cameraPosition, rayDirection);
 	}
 }
+

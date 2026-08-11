@@ -18,3 +18,4 @@ public class Light {
 		return radius;
 	}	
 }
+

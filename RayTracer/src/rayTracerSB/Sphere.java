@@ -46,3 +46,4 @@ public class Sphere {
 		return centerPosition;
 	}
 }
+
